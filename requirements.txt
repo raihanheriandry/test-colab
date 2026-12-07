@@ -1,0 +1,4 @@
+# Tambahkan library tambahan di sini jika diperlukan di Colab
+# Contoh:
+# scikit-learn
+# pandas
